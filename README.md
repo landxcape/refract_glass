@@ -1,9 +1,10 @@
 # refract_glass
 
-Lightweight refractive glass surfaces for Flutter. Single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe tier.
+[![pub package](https://img.shields.io/pub/v/refract_glass.svg)](https://pub.dev/packages/refract_glass)
+[![CI](https://github.com/landxcape/refract_glass/actions/workflows/ci.yml/badge.svg)](https://github.com/landxcape/refract_glass/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/landxcape/refract_glass/blob/main/LICENSE)
 
-<!-- TODO: Replace with a real screenshot or GIF from example/ -->
-<!-- ![refract_glass demo](doc/demo.gif) -->
+Lightweight refractive glass surfaces for Flutter. Single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe tier.
 
 ## Highlights
 
@@ -12,6 +13,19 @@ Lightweight refractive glass surfaces for Flutter. Single-pass Impeller shader w
 - **Zero required setup:** no `ThemeExtension` registration, no mandatory `preload()`, and no shader asset paths to configure. Defaults derive automatically from `RefractGlassScope` or `MediaQuery.platformBrightnessOf(context)`.
 - **Single options class:** all optical controls live cleanly on `RefractGlassStyle` (`bevelWidth`, `refractStrength`, `blurRadius`, `dispersion`, `grainStrength`, `grainCellSize`, `baseOpacity`, `specularScale`, `vibrancy`, `lightDirection`, `filterQuality`).
 - **Safe automatic fallback:** renders a painted `RoundedSuperellipseBorder` surface whenever Impeller shader filters are unavailable (Skia, web/software renderers, or widget tests).
+
+## Installation
+
+```sh
+flutter pub add refract_glass
+```
+
+Or add it manually to your `pubspec.yaml`:
+
+```yaml
+dependencies:
+  refract_glass: ^0.1.0
+```
 
 ## Quickstart
 
