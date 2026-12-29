@@ -19,13 +19,6 @@ Refractive glass surfaces for Flutter using a single-pass Impeller shader with b
 flutter pub add refract_glass
 ```
 
-Or add it manually to your `pubspec.yaml`:
-
-```yaml
-dependencies:
-  refract_glass: ^0.1.0
-```
-
 ## Quickstart
 
 Replace a `Container` with `RefractGlass`:
