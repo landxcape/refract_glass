@@ -8,7 +8,7 @@ Future<void> main() async {
   runApp(const RefractGlassExampleApp());
 }
 
-/// Interactive showcase for [RefractGlass] (Tier 1) and [GrainSurface] (Tier 2).
+/// Demo app for [RefractGlass] and [GrainSurface].
 class RefractGlassExampleApp extends StatefulWidget {
   const RefractGlassExampleApp({super.key});
 
@@ -268,7 +268,7 @@ class _DemoScreenState extends State<_DemoScreen> {
                 ),
                 const SizedBox(height: 24),
                 Text(
-                  'Tier 2: List-Safe GrainSurface Cards',
+                  'List-Safe GrainSurface Cards',
                   style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w600,
@@ -291,7 +291,7 @@ class _DemoScreenState extends State<_DemoScreen> {
               ],
             ),
           ),
-          // Floating Tier 1 chrome header.
+          // Floating chrome header.
           Positioned(
             top: 0,
             left: 16,
@@ -341,7 +341,7 @@ class _DemoScreenState extends State<_DemoScreen> {
               ),
             ),
           ),
-          // Floating Tier 1 sheet footer bar.
+          // Floating sheet footer bar.
           Positioned(
             left: 20,
             right: 20,

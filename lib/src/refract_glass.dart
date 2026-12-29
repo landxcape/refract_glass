@@ -7,7 +7,7 @@ import 'package:refract_glass/src/refract_glass_theme.dart';
 
 enum _RefractGlassRole { hero, chrome, sheet }
 
-/// Drop-in Tier 1 refractive glass container powered by a single-pass Impeller
+/// Drop-in refractive glass container powered by a single-pass Impeller
 /// GLSL [ui.ImageFilter.shader].
 ///
 /// Mirrors [Container]'s layout parameters (`child`, `width`, `height`,

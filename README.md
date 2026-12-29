@@ -3,7 +3,7 @@
 [![pub package](https://img.shields.io/pub/v/refract_glass.svg)](https://pub.dev/packages/refract_glass)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/landxcape/refract_glass/blob/main/LICENSE)
 
-Refractive glass surfaces for Flutter using a single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe tier.
+Refractive glass surfaces for Flutter using a single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe `GrainSurface`.
 
 ## Features
 
@@ -92,12 +92,12 @@ RefractGlass(
 )
 ```
 
-## Tier 1 vs Tier 2 (Performance Guardrails)
+## RefractGlass vs GrainSurface
 
-| Tier | Widget | Rendering | Recommended Usage |
-| :--- | :--- | :--- | :--- |
-| **Tier 1** | `RefractGlass` | Impeller `BackdropFilterLayer` + single-pass GLSL shader | **1–3 floating surfaces per screen** (hero cards, floating docks, top bars, modal sheets). **Never** place inside scrolling list items or nest inside another `RefractGlass`. |
-| **Tier 2** | `GrainSurface` | `DecoratedBox` + `RoundedSuperellipseBorder` + optional cached `64×64` noise tile | **Unlimited** scrolling list cards, form groups, rows, and nested chips. No shader or backdrop-copy cost. |
+| Widget | Rendering | Recommended Usage |
+| :--- | :--- | :--- |
+| `RefractGlass` | Impeller `BackdropFilterLayer` + single-pass GLSL shader | **1–3 floating surfaces per screen** (hero cards, floating docks, top bars, modal sheets). **Never** place inside scrolling list items or nest inside another `RefractGlass`. |
+| `GrainSurface` | `DecoratedBox` + `RoundedSuperellipseBorder` + optional cached `64×64` noise tile | **Unlimited** scrolling list cards, form groups, rows, and nested chips. No shader or backdrop-copy cost. |
 
 ```dart
 GrainSurface(

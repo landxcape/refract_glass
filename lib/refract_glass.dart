@@ -4,10 +4,10 @@
 /// compatible with `material_ui`, legacy Material, Cupertino, and custom
 /// widget apps.
 ///
-/// Provides [RefractGlass] (Tier 1 single-pass Impeller shader surface),
+/// Provides [RefractGlass] (single-pass Impeller shader surface),
 /// [RefractGlassStyle] (immutable optical configuration),
 /// [RefractGlassTheme] and [RefractGlassScope] (optional inherited theming),
-/// and [GrainSurface] (Tier 2 zero-shader, list-safe superellipse container).
+/// and [GrainSurface] (zero-shader, list-safe superellipse container).
 library;
 
 export 'package:refract_glass/src/grain_surface.dart';

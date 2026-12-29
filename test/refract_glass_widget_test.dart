@@ -202,13 +202,13 @@ void main() {
                 grainStrength: 0.0,
                 color: const Color(0xFF3F51B5),
                 borderRadius: BorderRadius.circular(16),
-                child: const Text('Tier 2 Card'),
+                child: const Text('Grain Card'),
               ),
             ),
           ),
         );
 
-        expect(find.text('Tier 2 Card'), findsOneWidget);
+        expect(find.text('Grain Card'), findsOneWidget);
         expect(tester.getSize(find.byType(GrainSurface)), const Size(200, 92));
         expect(
           find.descendant(

@@ -5,7 +5,7 @@ import 'dart:ui' as ui;
 import 'package:flutter/widgets.dart';
 import 'package:refract_glass/src/refract_glass_theme.dart';
 
-/// Lightweight Tier 2 superellipse container with optional sandblasted grain
+/// List-safe superellipse container with optional sandblasted grain
 /// and zero `BackdropFilter` or `FragmentShader` overhead.
 ///
 /// Safe for scrolling list cards, form groups, rows, and nested chips. When
