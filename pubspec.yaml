@@ -3,7 +3,7 @@ description: >-
   Refractive glass surfaces for Flutter: single-pass Impeller shader with bevel
   refraction, superellipse corners, chromatic dispersion, optional grain, and a
   list-safe tier.
-version: 0.1.0
+version: 0.1.1
 homepage: https://github.com/landxcape/refract_glass
 repository: https://github.com/landxcape/refract_glass
 issue_tracker: https://github.com/landxcape/refract_glass/issues

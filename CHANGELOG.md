@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-29
+
+### Changed
+- Tightened `README.md`, `example/README.md`, public docstrings, and shader comments; added package badges and installation instructions.
+- Restricted GitHub Actions CI workflow to run only on `v*` release tags.
+
 ## [0.1.0] - 2026-12-29
 
 ### Added
