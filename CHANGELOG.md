@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Native Android Impeller preview screenshots in `doc/` (`refract_dock.png`, `refract_hero.png`), embedded in `README.md`.
+
 ### Changed
 - Replaced `Tier 1` / `Tier 2` wording with `RefractGlass` / `GrainSurface` across `pubspec.yaml`, `README.md`, `example/`, docstrings, and tests.
 - Removed the hardcoded version pin from `README.md` (`flutter pub add refract_glass` only) and synced `example/pubspec.yaml` to `0.1.1+1`.

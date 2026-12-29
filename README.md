@@ -5,6 +5,12 @@
 
 Refractive glass surfaces for Flutter using a single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe `GrainSurface`.
 
+![RefractGlass floating dock and FAB with bevel refraction and chromatic dispersion](doc/refract_dock.png)
+
+![RefractGlass hero card with superellipse corners and sandblasted grain](doc/refract_hero.png)
+
+*Captured on Android (Impeller).*
+
 ## Features
 
 - **Drop-in like `Container`:** supports `child`, `width`, `height`, `padding`, `margin`, `alignment`, `constraints`, `transform`, `transformAlignment`, `borderRadius`, `color`, and `showShadow`.
