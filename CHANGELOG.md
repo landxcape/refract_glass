@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- Replaced `Tier 1` / `Tier 2` wording with `RefractGlass` / `GrainSurface` across `pubspec.yaml`, `README.md`, `example/`, docstrings, and tests.
+- Removed the hardcoded version pin from `README.md` (`flutter pub add refract_glass` only) and synced `example/pubspec.yaml` to `0.1.1+1`.
+
+### Removed
+- Removed the GitHub Actions CI workflow and its `README.md` badge.
+
 ## [0.1.1] - 2026-12-29
 
 ### Changed
