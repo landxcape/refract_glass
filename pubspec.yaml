@@ -1,0 +1,32 @@
+name: refract_glass
+description: >-
+  Refractive glass surfaces for Flutter: single-pass Impeller shader with bevel
+  refraction, superellipse corners, chromatic dispersion, optional grain, and a
+  list-safe tier.
+version: 0.1.0
+homepage: https://github.com/landxcape/refract_glass
+repository: https://github.com/landxcape/refract_glass
+issue_tracker: https://github.com/landxcape/refract_glass/issues
+topics:
+  - glass
+  - shader
+  - impeller
+  - refraction
+  - ui
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  shaders:
+    - shaders/refract_glass.frag

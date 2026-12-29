@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [0.1.0] - 2026-12-29
+
+### Added
+- `RefractGlass` (Tier 1) drop-in refractive glass container built strictly on `package:flutter/widgets.dart` (compatible with `material_ui`, legacy `flutter/material.dart`, `cupertino`, and custom widget trees), powered by a single-pass Impeller GLSL `ImageFilter.shader` with automatic `RoundedSuperellipseBorder` fallback.
+- Role constructors `RefractGlass.hero`, `RefractGlass.chrome`, and `RefractGlass.sheet`, optional explicit `brightness` override, and optional `RefractGlass.preload()`.
+- `RefractGlassStyle` immutable optical configuration with `fromBrightness`, `narrowBar`, `sheet`, `withHighContrast`, `copyWith`, and `lerp`.
+- `RefractGlassTheme` immutable preset bundle and `RefractGlassScope` (`InheritedTheme`) with automatic `MediaQuery.platformBrightnessOf` fallback.
+- `GrainSurface` (Tier 2) zero-shader, list-safe superellipse container with optional cached `64x64` sandblasted grain texture and brightness-derived default surface color.
+- Per-corner superellipse SDF (`vec4 uCornerRadii`), gated single-pass 5-tap blur (`blurRadius`), chromatic dispersion, directional Fresnel rim, vibrancy, light direction, grain cell size, and filter quality controls.
