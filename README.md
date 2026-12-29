@@ -1,7 +1,6 @@
 # refract_glass
 
 [![pub package](https://img.shields.io/pub/v/refract_glass.svg)](https://pub.dev/packages/refract_glass)
-[![CI](https://github.com/landxcape/refract_glass/actions/workflows/ci.yml/badge.svg)](https://github.com/landxcape/refract_glass/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/landxcape/refract_glass/blob/main/LICENSE)
 
 Refractive glass surfaces for Flutter using a single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe tier.
