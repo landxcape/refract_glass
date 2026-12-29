@@ -16,15 +16,15 @@ enum _RefractGlassRole { hero, chrome, sheet }
 /// [RefractGlassStyle] configuration object.
 ///
 /// ### Zero-setup defaults
-/// - Framework-agnostic (`package:flutter/widgets.dart`): works identically
-///   with `material_ui`, legacy `flutter/material.dart`, `cupertino`, and
-///   custom widget trees.
+/// - Framework-agnostic (`package:flutter/widgets.dart`): works with
+///   `material_ui`, legacy `flutter/material.dart`, `cupertino`, and custom
+///   widget trees.
 /// - Resolves presets from the nearest [RefractGlassScope], or derives
 ///   defaults automatically from [brightness] /
 ///   [MediaQuery.platformBrightnessOf].
-/// - Loads its bundled shader lazily and renders a matching painted
-///   [RoundedSuperellipseBorder] fallback until ready (and on Skia, web,
-///   software renderers, or widget tests).
+/// - Loads its bundled shader lazily and falls back to a painted
+///   [RoundedSuperellipseBorder] until ready (and on Skia, web, software
+///   renderers, or widget tests).
 ///
 /// ### Performance guardrails
 /// - Strictly for **1–3 floating surfaces per screen** (hero cards, floating

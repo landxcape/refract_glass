@@ -152,7 +152,7 @@ void main() {
   vec3 lipEnv = texture(uTexture, toSamplerUv(envUv)).rgb;
   base = mix(base, lipEnv, lip * lip * 0.08);
 
-  // Subtle vibrancy boost keeps refracted colors alive beneath glass tint.
+  // Saturation boost under the glass tint.
   float baseLum = dot(base, vec3(0.299, 0.587, 0.114));
   base = clamp(mix(vec3(baseLum), base, uVibrancy), 0.0, 1.0);
 
@@ -180,7 +180,7 @@ void main() {
   );
   color = 1.0 - (1.0 - color) * (1.0 - specLayer);
 
-  // Tactile sandblasted grain calibrated to read cleanly on high-DPI displays.
+  // Apply card-locked grain.
   color += grainCentered * uGrainStrength;
 
   fragColor = vec4(clamp(color, 0.0, 1.0), 1.0);

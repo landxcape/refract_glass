@@ -4,15 +4,15 @@
 [![CI](https://github.com/landxcape/refract_glass/actions/workflows/ci.yml/badge.svg)](https://github.com/landxcape/refract_glass/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/landxcape/refract_glass/blob/main/LICENSE)
 
-Lightweight refractive glass surfaces for Flutter. Single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe tier.
+Refractive glass surfaces for Flutter using a single-pass Impeller shader with bevel refraction, per-corner superellipse geometry, chromatic dispersion, optional gated blur and sandblasted grain, plus a zero-shader list-safe tier.
 
-## Highlights
+## Features
 
 - **Drop-in like `Container`:** supports `child`, `width`, `height`, `padding`, `margin`, `alignment`, `constraints`, `transform`, `transformAlignment`, `borderRadius`, `color`, and `showShadow`.
-- **Framework-agnostic & zero dependencies:** built strictly on `package:flutter/widgets.dart` — works identically with `material_ui`, legacy `flutter/material.dart`, `cupertino`, and custom widget apps.
-- **Zero required setup:** no `ThemeExtension` registration, no mandatory `preload()`, and no shader asset paths to configure. Defaults derive automatically from `RefractGlassScope` or `MediaQuery.platformBrightnessOf(context)`.
-- **Single options class:** all optical controls live cleanly on `RefractGlassStyle` (`bevelWidth`, `refractStrength`, `blurRadius`, `dispersion`, `grainStrength`, `grainCellSize`, `baseOpacity`, `specularScale`, `vibrancy`, `lightDirection`, `filterQuality`).
-- **Safe automatic fallback:** renders a painted `RoundedSuperellipseBorder` surface whenever Impeller shader filters are unavailable (Skia, web/software renderers, or widget tests).
+- **Framework-agnostic, no external dependencies:** built on `package:flutter/widgets.dart` — works with `material_ui`, legacy `flutter/material.dart`, `cupertino`, and custom widget apps.
+- **Works out of the box:** no `ThemeExtension` registration, mandatory `preload()`, or shader asset paths to configure. Defaults derive from `RefractGlassScope` or `MediaQuery.platformBrightnessOf(context)`.
+- **Single options class:** all optical controls are grouped on `RefractGlassStyle` (`bevelWidth`, `refractStrength`, `blurRadius`, `dispersion`, `grainStrength`, `grainCellSize`, `baseOpacity`, `specularScale`, `vibrancy`, `lightDirection`, `filterQuality`).
+- **Automatic fallback:** renders a painted `RoundedSuperellipseBorder` surface whenever Impeller shader filters are unavailable (Skia, web/software renderers, or widget tests).
 
 ## Installation
 
@@ -29,7 +29,7 @@ dependencies:
 
 ## Quickstart
 
-Swap a `Container` for `RefractGlass` with zero boilerplate:
+Replace a `Container` with `RefractGlass`:
 
 ```dart
 import 'package:flutter/widgets.dart';
@@ -55,7 +55,7 @@ RefractGlass.sheet(child: modalContent)
 
 ### Optional Warmup (`preload`)
 
-To avoid a one-frame painted fallback flash on the very first paint, optionally warm up the shader during startup:
+To avoid a one-frame painted fallback flash on the first paint, optionally warm up the shader during startup:
 
 ```dart
 Future<void> main() async {
@@ -83,7 +83,7 @@ final customStyle = RefractGlassStyle.fromBrightness(Brightness.dark).copyWith(
   refractStrength: 14,
   blurRadius: 1.5,
   dispersion: 0.20,
-  grainStrength: 0.0, // disable grain for pure smooth glass
+  grainStrength: 0.0, // disable grain for smooth glass
 );
 
 RefractGlass(
@@ -98,7 +98,7 @@ RefractGlass(
 | Tier | Widget | Rendering | Recommended Usage |
 | :--- | :--- | :--- | :--- |
 | **Tier 1** | `RefractGlass` | Impeller `BackdropFilterLayer` + single-pass GLSL shader | **1–3 floating surfaces per screen** (hero cards, floating docks, top bars, modal sheets). **Never** place inside scrolling list items or nest inside another `RefractGlass`. |
-| **Tier 2** | `GrainSurface` | Pure `DecoratedBox` + `RoundedSuperellipseBorder` + optional cached `64×64` noise tile | **Unlimited** scrolling list cards, form groups, rows, and nested chips. Zero shader or backdrop-copy cost. |
+| **Tier 2** | `GrainSurface` | `DecoratedBox` + `RoundedSuperellipseBorder` + optional cached `64×64` noise tile | **Unlimited** scrolling list cards, form groups, rows, and nested chips. No shader or backdrop-copy cost. |
 
 ```dart
 GrainSurface(
@@ -111,5 +111,5 @@ GrainSurface(
 ## Impeller & Platform Notes
 
 - Full refractive optics require **Impeller** (`ui.ImageFilter.isShaderFilterSupported == true`, default on iOS, macOS, and modern Android).
-- On Skia, web, software renderers, or widget tests, `RefractGlass` automatically renders a matching `RoundedSuperellipseBorder` painted fallback with no errors.
+- On Skia, web, software renderers, or widget tests, `RefractGlass` automatically renders a matching `RoundedSuperellipseBorder` painted fallback.
 - Respects `MediaQuery.highContrastOf(context)` automatically via `RefractGlassStyle.withHighContrast`.
